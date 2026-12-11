@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Washify Laundry</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="">
+<header class="site-nav"><div class="wrap">
+  <a class="brand" href="index.html"><i></i>Washify</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="navLinks" id="navToggle">Menu</button>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="index.html#about">About</a><a href="index.html#services">Services</a><a href="index.html#shops">Shops</a><a href="index.html#how">How it works</a><a href="index.html#contact">Contact</a>
+    <a href="login.html">Log in</a><a class="btn sm" href="register.html">Register</a>
+  </nav></div></header>
+<main class="block"><div class="wrap" style="max-width:760px">
+  <h1>About Washify</h1>
+  <p class="lead">Washify is a laundry pickup and delivery management system. It lets customers book laundry services from approved shops, and gives shops and administrators the tools to run the work behind it.</p>
+  <h2>Three kinds of accounts</h2>
+  <h3>Customers</h3><p>Find shops, compare services and prices, place orders with pickup and delivery times, follow progress, pay, and leave reviews.</p>
+  <h3>Laundry shops</h3><p>Manage the shop profile and service list, accept or decline orders, run pickups and deliveries, record payments, and read sales reports.</p>
+  <h3>Administrators</h3><p>Approve or reject every registration, suspend accounts when needed, manage service categories, and watch orders and revenue across the platform.</p>
+  <h2>Why accounts need approval</h2>
+  <p>Customers hand their clothes to strangers and shops enter customers' homes. Approval gives an administrator the chance to check that each account is genuine. Pending, rejected and suspended accounts cannot use the system.</p>
+  <p><a class="btn" href="register.html">Create an account</a> <a class="btn ghost" href="index.html">Back to home</a></p>
+</div></main>
+<footer class="site-footer"><div class="wrap"><div><strong style="color:#fff;font-family:var(--serif);font-size:1.15rem">Washify</strong><br>Laundry pickup and delivery from shops near you.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="login.html">Log in</a> &nbsp; <a href="register.html">Register</a></div><div class="small">&copy; <span id="yr"></span> Washify Laundry. All rights reserved.</div></div></footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();
+var t=document.getElementById('navToggle'),l=document.getElementById('navLinks');
+if(t){t.onclick=function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o)};l.onclick=function(e){if(e.target.closest('a'))l.classList.remove('open')}}</script>
+
+</body>
+</html>

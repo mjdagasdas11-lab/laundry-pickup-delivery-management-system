@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customers | Washify Laundry</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body data-root="../" data-role="admin" data-page="admin-customers">
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+  <div class="main-col" data-bubbles data-calm>
+    <header class="topbar" id="topbar"></header>
+    <main class="content" id="content">
+<div class="page-head"><div><h1>Customers and shop owners</h1><p>Search accounts, suspend or reactivate access, or remove an account.</p></div></div>
+<div class="filters">
+  <input id="q" type="search" placeholder="Search name or email" aria-label="Search">
+<select id="role" aria-label="Account type"><option value="customer">Customers</option><option value="shop_owner">Shop owners</option><option value="rider">Riders</option><option value="">All accounts</option></select>
+  <select id="status" aria-label="Status"><option value="">Any status</option><option>Pending</option><option>Approved</option><option>Rejected</option><option>Suspended</option></select>
+</div><div id="list"></div>
+    </main>
+  </div>
+</div>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/admin.js"></script>
+<script src="../assets/js/bubbles.js"></script>
+</body>
+</html>

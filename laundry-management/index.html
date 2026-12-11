@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Washify Laundry | Laundry picked up and delivered</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="">
+<header class="site-nav"><div class="wrap">
+  <a class="brand" href="index.html"><i></i>Washify</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="navLinks" id="navToggle">Menu</button>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="index.html#about">About</a><a href="index.html#services">Services</a><a href="index.html#shops">Shops</a><a href="index.html#how">How it works</a><a href="index.html#contact">Contact</a>
+    <a href="login.html">Log in</a><a class="btn sm" href="register.html">Register</a>
+  </nav></div></header>
+<main>
+<section class="hero" id="home" data-bubbles><div class="wrap">
+  <div>
+    <h1>Your laundry, collected from your door and returned clean.</h1>
+    <p class="lead">Washify connects you with approved laundry shops in your area. Book a pickup, follow your order through every stage, and pay when it arrives.</p>
+    <div class="row"><a class="btn" href="register.html">Create an account</a><a class="btn ghost" href="login.html">Log in</a></div>
+  </div>
+  <aside class="tag hole care-label" aria-label="Example order tracker">
+    <h3><span>Order Washify</span><span class="small muted">Wash and fold</span></h3>
+    <ul>
+      <li class="done"><b></b>Order placed</li><li class="done"><b></b>Picked up from you</li>
+      <li class="now"><b></b>Being washed</li><li><b></b>Ready for delivery</li><li><b></b>Delivered</li>
+    </ul>
+    <div class="foot">An example of what you see after you book.</div>
+  </aside>
+</div></section>
+
+<section class="block alt" id="about"><div class="wrap">
+  <div class="section-head"><h2>One place for customers, shops and the admin who keeps both honest</h2>
+  <p>Washify is a booking and management system for laundry pickup and delivery. Customers order, shops fulfil, and an administrator approves every account before it can be used, so you always deal with a verified shop or customer.</p></div>
+  <div class="benefits">
+    <div><strong>Customers</strong><br>Browse shops, compare prices, schedule pickup and delivery, and track each order.</div>
+    <div><strong>Laundry shops</strong><br>List your services, accept orders, run pickups and deliveries, and see your sales.</div>
+  </div>
+</div></section>
+
+<section class="block" id="services"><div class="wrap">
+  <div class="section-head"><h2>What you can get cleaned</h2><p>Categories are set by the platform. Each shop lists its own services and prices under them.</p></div>
+  <div class="cat-list" id="cats">
+    <div><h3>Wash and Fold</h3><p class="muted">Everyday clothes, priced by the kilo.</p></div>
+    <div><h3>Dry Cleaning</h3><p class="muted">Suits, dresses and delicate fabrics.</p></div>
+    <div><h3>Ironing and Pressing</h3><p class="muted">Pressed and hung, ready to wear.</p></div>
+    <div><h3>Bedding and Linens</h3><p class="muted">Comforters, blankets, sheets and curtains.</p></div>
+    <div><h3>Shoes and Bags</h3><p class="muted">Cleaning and care for shoes and bags.</p></div>
+  </div>
+</div></section>
+
+<section class="block alt" id="shops"><div class="wrap">
+  <div class="section-head"><h2>Shops on Washify</h2><p>Only shops approved by an administrator are listed.</p></div>
+  <div class="shop-grid" id="shopGrid"><div class="empty" style="grid-column:1/-1">Loading shops...</div></div>
+</div></section>
+
+<section class="block" id="how"><div class="wrap">
+  <div class="section-head"><h2>How it works</h2></div>
+  <ol class="steps">
+    <li><h3>Register</h3><p class="muted">Create a customer account. An administrator reviews and approves it.</p></li>
+    <li><h3>Book</h3><p class="muted">Pick a shop, choose services and quantities, then set pickup and delivery times.</p></li>
+    <li><h3>Follow</h3><p class="muted">Watch the status change from accepted to picked up, washing and out for delivery.</p></li>
+    <li><h3>Receive and review</h3><p class="muted">Pay as agreed, then rate the shop so others know what to expect.</p></li>
+  </ol>
+</div></section>
+
+<section class="block alt"><div class="wrap">
+  <div class="section-head"><h2>Why use it</h2></div>
+  <div class="benefits">
+    <div><strong>Verified accounts.</strong> Every customer and shop is approved before it can log in.</div>
+    <div><strong>Clear prices.</strong> You see the service price and delivery fee before you place an order.</div>
+    <div><strong>Real-time status.</strong> Each stage of your order is recorded with the time it happened.</div>
+    <div><strong>Notifications.</strong> You are told when an order is accepted, picked up or on its way.</div>
+    <div><strong>Honest reviews.</strong> Only customers with a delivered order can rate a shop.</div>
+    <div><strong>Shops stay organised.</strong> Orders, pickups, deliveries and payments live in one dashboard.</div>
+  </div>
+</div></section>
+
+<section class="block" id="contact"><div class="wrap contact-grid">
+  <div><h2>Questions? Write to us.</h2><p>Want to list your laundry shop or have trouble with an account? Send a message and we will reply by email.</p>
+  <p class="muted">Messages open in your email app, addressed to the platform administrator.</p></div>
+  <form id="contactForm" class="tag" novalidate>
+    <div class="field"><label for="cn">Your name</label><input id="cn" name="name" required></div>
+    <div class="field"><label for="ce">Your email</label><input id="ce" name="email" type="email" required></div>
+    <div class="field"><label for="cm">Message</label><textarea id="cm" name="message" required></textarea></div>
+    <div class="form-error" id="contactErr" role="alert"></div><button class="btn" type="submit">Write message</button>
+  </form>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><div><strong style="color:#fff;font-family:var(--serif);font-size:1.15rem">Washify</strong><br>Laundry pickup and delivery from shops near you.</div>
+<div><a href="about.html">About</a> &nbsp; <a href="login.html">Log in</a> &nbsp; <a href="register.html">Register</a></div><div class="small">&copy; <span id="yr"></span> Washify Laundry. All rights reserved.</div></div></footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();
+var t=document.getElementById('navToggle'),l=document.getElementById('navLinks');
+if(t){t.onclick=function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o)};l.onclick=function(e){if(e.target.closest('a'))l.classList.remove('open')}}</script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/bubbles.js"></script>
+<script>
+// Set the address that receives contact messages.
+var CONTACT_EMAIL = 'admin@laundry.local';
+(async function () {
+  try {
+    var d = (await get('public/featured-shops.php')).data;
+    if (d.categories.length) document.getElementById('cats').innerHTML = d.categories.map(function (c) { return '<div><h3>' + esc(c.name) + '</h3><p class="muted">' + esc(c.description || '') + '</p></div>'; }).join('');
+    document.getElementById('shopGrid').innerHTML = d.shops.length ? d.shops.map(function (s) {
+      return '<article class="shop-card"><div class="thumb">' + (s.logo ? '<img src="' + esc(s.logo) + '" alt="">' : esc(s.shop_name.trim()[0].toUpperCase())) + '</div><div class="body"><h3>' + esc(s.shop_name) + '</h3><p class="small muted">' + esc(s.address) + '</p>' +
+        '<div class="meta"><span>' + (s.from_price ? 'From ' + peso(s.from_price) : 'Services coming soon') + '</span><span>' + (s.rating ? s.rating + ' / 5' : 'New') + '</span></div></div></article>';
+    }).join('') : '<div class="empty" style="grid-column:1/-1">No shops have been approved yet. Shop owners can <a href="register.html">register here</a>.</div>';
+  } catch (e) { document.getElementById('shopGrid').innerHTML = '<div class="empty" style="grid-column:1/-1">' + esc(e.message) + '</div>'; }
+})();
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target, err = document.getElementById('contactErr');
+  if (!f.name.value.trim() || !/^\S+@\S+\.\S+$/.test(f.email.value) || !f.message.value.trim()) { err.textContent = 'Fill in your name, a valid email and a message.'; return; }
+  err.textContent = '';
+  location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Message from ' + f.name.value.trim()) + '&body=' + encodeURIComponent(f.message.value + '\n\n' + f.name.value + ' (' + f.email.value + ')');
+});
+</script>
+</body>
+</html>

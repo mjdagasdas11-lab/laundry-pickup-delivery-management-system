@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New order | Washify Laundry</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body data-root="../" data-role="customer" data-page="customer-create-order">
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+  <div class="main-col" data-bubbles data-calm>
+    <header class="topbar" id="topbar"></header>
+    <main class="content" id="content">
+<div class="page-head"><div><h1>New order</h1><p>Choose a shop, say what needs washing, and pick your pickup and delivery times.</p></div></div>
+<div id="orderBody"><form id="orderForm" class="two-col" novalidate>
+  <div>
+    <section class="panel"><h2>1. Shop and services</h2>
+      <div class="field"><label for="shop">Laundry shop</label><select id="shop"></select></div>
+      <div id="svcList"></div></section>
+    <section class="panel"><h2>2. Pickup and delivery</h2>
+      <div class="field"><label for="pa">Pickup address</label><input id="pa" name="pickup_address" required maxlength="255"></div>
+      <div class="grid-2"><div class="field"><label for="pd">Pickup date</label><input id="pd" type="date" name="pickup_date" required></div>
+      <div class="field"><label for="pt">Pickup time</label><input id="pt" type="time" name="pickup_time" value="09:00" required></div></div>
+      <div class="field"><label for="da">Delivery address</label><input id="da" name="delivery_address" maxlength="255" placeholder="Leave blank to use the pickup address"></div>
+      <div class="grid-2"><div class="field"><label for="dd">Delivery date</label><input id="dd" type="date" name="delivery_date" required></div>
+      <div class="field"><label for="dt">Delivery time</label><input id="dt" type="time" name="delivery_time" value="17:00" required></div></div>
+      <div class="field"><label for="nt">Notes for the shop (optional)</label><textarea id="nt" name="notes" maxlength="500" placeholder="Gate code, stains to check, items to hang"></textarea></div></section>
+  </div>
+  <aside class="panel"><h2>3. Payment</h2>
+    <div class="field"><label for="pm">Payment method</label><select id="pm" name="payment_method"><option>Cash on Delivery</option><option>GCash</option><option>Bank Transfer</option></select>
+    <div class="hint">The shop marks your order as paid once payment arrives.</div></div>
+    <table class="bill" id="bill"></table>
+    <div class="form-error" role="alert"></div>
+    <button class="btn" type="submit" style="width:100%">Place order</button></aside>
+</form></div>
+    </main>
+  </div>
+</div>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/customer.js"></script>
+<script src="../assets/js/bubbles.js"></script>
+</body>
+</html>

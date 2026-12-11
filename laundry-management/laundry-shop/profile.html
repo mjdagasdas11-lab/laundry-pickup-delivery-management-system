@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop profile | Washify Laundry</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body data-root="../" data-role="shop_owner" data-page="shop-profile">
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+  <div class="main-col" data-bubbles data-calm>
+    <header class="topbar" id="topbar"></header>
+    <main class="content" id="content">
+<div class="page-head"><div><h1>Shop profile</h1><p>This is what customers see when they browse shops.</p></div></div>
+<section class="panel" style="max-width:640px"><p class="small muted">Owner account: <span id="owner"></span></p>
+<form id="shopForm" novalidate enctype="multipart/form-data">
+  <div class="row" style="align-items:flex-end;margin-bottom:1rem"><div class="logo-preview" id="logoPrev"></div><div class="field" style="flex:1;margin:0;min-width:200px"><label for="lg">Shop logo (JPG, PNG or WebP, up to 2 MB)</label><input id="lg" name="logo" type="file" accept="image/jpeg,image/png,image/webp"></div></div>
+  <div class="field"><label for="sn">Shop name</label><input id="sn" name="shop_name" required maxlength="140"></div>
+  <div class="field"><label for="sa">Shop address</label><input id="sa" name="address" required maxlength="255"></div>
+  <div class="grid-2"><div class="field"><label for="sp">Shop phone</label><input id="sp" name="phone"></div>
+  <div class="field"><label for="sf">Delivery fee (PHP)</label><input id="sf" name="delivery_fee" type="number" min="0" step="0.01" required></div></div>
+  <div class="grid-2"><div class="field"><label for="so">Opens</label><input id="so" name="opening_time" type="time" required></div>
+  <div class="field"><label for="sc">Closes</label><input id="sc" name="closing_time" type="time" required></div></div>
+  <div class="field"><label for="sd">About your shop</label><textarea id="sd" name="description" maxlength="1000"></textarea></div>
+  <div class="field"><label style="font-weight:500"><input type="checkbox" name="is_open" value="1"> Accepting new orders</label></div>
+  <div class="form-error" role="alert"></div><button class="btn" type="submit">Save shop profile</button></form></section>
+    </main>
+  </div>
+</div>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/laundry-shop.js"></script>
+<script src="../assets/js/bubbles.js"></script>
+</body>
+</html>

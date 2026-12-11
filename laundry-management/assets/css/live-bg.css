@@ -1,0 +1,19 @@
+/* Live background: soap bubbles + soft wash waves (see assets/js/live-bg.js) */
+#live-bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; display: block; }
+
+/* let the canvas show through the page shells */
+.dash { background: transparent; }
+body.lb-dash { background: var(--gray-100); }
+body:has(.dash) { background: var(--gray-100); }
+.auth-main { background: transparent; }
+.auth-side { background: linear-gradient(135deg, rgba(10,10,10,.94), rgba(45,45,45,.92)); }
+.hero { background: linear-gradient(180deg, rgba(245,245,245,.78) 0%, rgba(255,255,255,.3) 100%); }
+section[style*="gray-100"] { background: rgba(245,245,245,.7) !important; }
+
+/* slightly translucent surfaces so bubbles drift visibly behind them */
+.panel, .stat, .shop-card { background: rgba(255,255,255,.9); }
+.card { background: rgba(255,255,255,.92); }
+
+.hero-art-icon { animation: lb-float 5s ease-in-out infinite; }
+@keyframes lb-float { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-12px) rotate(3deg); } }
+@media (prefers-reduced-motion: reduce) { .hero-art-icon { animation: none; } }

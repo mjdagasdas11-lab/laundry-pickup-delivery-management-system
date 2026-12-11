@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | Washify Laundry</title>
+<link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/auth.css">
+</head>
+<body data-root="">
+<div class="auth-page"><aside class="auth-side" data-bubbles><a class="brand" href="index.html"><i></i>Washify</a><div><h1>Create your account.</h1><ul><li>Register as a customer to order laundry pickup and delivery.</li><li>Register as a shop owner to receive orders from customers.</li><li>Register as a rider to pick up and deliver laundry orders.</li><li>An administrator reviews every registration.</li></ul></div><p class="small muted" style="margin:0">Laundry pickup and delivery</p></aside>
+<main class="auth-main"><div class="auth-card wide tag">
+  <h2>Register</h2><p class="muted">Your account will be reviewed before you can log in.</p>
+  <div class="role-switch" role="group" aria-label="Account type">
+    <button type="button" data-role="customer" aria-pressed="true">I am a customer</button>
+    <button type="button" data-role="shop_owner" aria-pressed="false">I own a laundry shop</button>
+    <button type="button" data-role="rider" aria-pressed="false">I am a rider</button>
+  </div>
+  <form id="registerForm" novalidate>
+    <div class="grid-2"><div class="field"><label for="full_name">Full name</label><input id="full_name" name="full_name" autocomplete="name" required maxlength="120"></div>
+    <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    <div class="field"><label for="address" id="addrLabel">Home address</label><input id="address" name="address" autocomplete="street-address" required maxlength="255"></div>
+    <div id="shopFields" class="hidden"><div class="field"><label for="shop_name">Shop name</label><input id="shop_name" name="shop_name" maxlength="140"></div>
+    <div class="field"><label for="shop_address">Shop address</label><input id="shop_address" name="shop_address" maxlength="255"></div></div>
+    <div id="riderFields" class="hidden">
+      <div class="grid-2">
+        <div class="field"><label for="vehicle_type">Vehicle type</label>
+          <select id="vehicle_type" name="vehicle_type">
+            <option value="Motorcycle">Motorcycle</option>
+            <option value="Tricycle">Tricycle</option>
+            <option value="Bicycle">Bicycle</option>
+            <option value="Van">Van</option>
+          </select>
+        </div>
+        <div class="field"><label for="plate_number">Plate number (optional)</label><input id="plate_number" name="plate_number" maxlength="30" placeholder="e.g. ABC 1234"></div>
+      </div>
+      <div class="field"><label for="service_area">Service area / Barangay</label><input id="service_area" name="service_area" maxlength="160" placeholder="Areas you cover for pickup and delivery"></div>
+    </div>
+    <div class="grid-2"><div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required><div class="hint">8+ characters with a letter and a number.</div></div>
+    <div class="field"><label for="confirm_password">Confirm password</label><input id="confirm_password" name="confirm_password" type="password" autocomplete="new-password" required></div></div>
+    <div class="form-error" id="formError" role="alert"></div>
+    <button class="btn" type="submit" style="width:100%">Create account</button>
+  </form>
+  <p style="margin:1.2rem 0 0" class="small">Already registered? <a href="login.html">Log in</a></p>
+</div></main></div>
+<script src="assets/js/auth.js"></script><script src="assets/js/bubbles.js"></script>
+</body>
+</html>

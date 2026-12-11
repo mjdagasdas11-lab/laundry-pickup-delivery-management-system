@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales reports | Washify Laundry</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body data-root="../" data-role="shop_owner" data-page="shop-reports">
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+  <div class="main-col" data-bubbles data-calm>
+    <header class="topbar" id="topbar"></header>
+    <main class="content" id="content">
+<div class="page-head"><div><h1>Sales reports</h1></div></div><form id="range" class="filters"><label for="from" style="margin:0">From</label><input id="from" type="date" name="from" aria-label="From date"><label for="to" style="margin:0">To</label><input id="to" type="date" name="to" aria-label="To date"><button class="btn" type="submit">Update</button><button type="button" class="btn ghost" id="printBtn">Print</button></form>
+<div id="stats"></div>
+<div class="two-col">
+  <section class="panel"><h2>Payments collected per day</h2><div id="daily"></div></section>
+  <section class="panel"><h2>Best-selling services</h2><div id="services"></div></section>
+</div>
+<section class="panel"><h2>Latest reviews</h2><div id="reviews"></div></section>
+    </main>
+  </div>
+</div>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/laundry-shop.js"></script>
+<script src="../assets/js/bubbles.js"></script>
+</body>
+</html>

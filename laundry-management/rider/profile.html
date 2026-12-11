@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My profile | Washify Laundry</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body data-root="../" data-role="rider" data-page="rider-profile">
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+  <div class="main-col" data-bubbles data-calm>
+    <header class="topbar" id="topbar"></header>
+    <main class="content" id="content">
+      <div class="page-head"><div><h1>My rider profile</h1><p>Keep your contact, vehicle, and service area current.</p></div></div>
+      <section class="panel" style="max-width:580px"><form id="riderForm" novalidate>
+        <div class="grid-2">
+          <div class="field"><label for="fn">Full name</label><input id="fn" name="full_name" required maxlength="120"></div>
+          <div class="field"><label for="ph">Phone</label><input id="ph" name="phone" required></div>
+        </div>
+        <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" disabled><div class="hint">Your email is your login and cannot be changed here.</div></div>
+        <div class="field"><label for="ad">Home address</label><input id="ad" name="address" required maxlength="255"></div>
+        <div class="grid-2">
+          <div class="field"><label for="vt">Vehicle type</label>
+            <select id="vt" name="vehicle_type"><option>Motorcycle</option><option>Tricycle</option><option>Bicycle</option><option>Van</option></select>
+          </div>
+          <div class="field"><label for="pl">Plate number</label><input id="pl" name="plate_number" maxlength="30"></div>
+        </div>
+        <div class="field"><label for="sa">Service area / Barangay</label><input id="sa" name="service_area" required maxlength="160"></div>
+        <div class="field"><label style="font-weight:500"><input type="checkbox" name="is_available" value="1"> Available for new pickup and delivery tasks</label></div>
+        <div class="form-error" role="alert"></div><button class="btn" type="submit">Save profile</button>
+      </form></section>
+    </main>
+  </div>
+</div>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/rider.js"></script>
+<script src="../assets/js/bubbles.js"></script>
+</body>
+</html>

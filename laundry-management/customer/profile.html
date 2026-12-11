@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My profile | Washify Laundry</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body data-root="../" data-role="customer" data-page="customer-profile">
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar"></aside>
+  <div class="main-col" data-bubbles data-calm>
+    <header class="topbar" id="topbar"></header>
+    <main class="content" id="content">
+<div class="page-head"><div><h1>My profile</h1></div></div><div id="stats"></div>
+<section class="panel" style="max-width:560px"><form id="profileForm" novalidate>
+  <div class="field"><label for="fn">Full name</label><input id="fn" name="full_name" required maxlength="120"></div>
+  <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" disabled><div class="hint">Your email is your login and cannot be changed here.</div></div>
+  <div class="field"><label for="ph">Phone</label><input id="ph" name="phone" required></div>
+  <div class="field"><label for="ad">Default pickup address</label><input id="ad" name="address" required maxlength="255"></div>
+  <div class="form-error" role="alert"></div><button class="btn" type="submit">Save profile</button></form></section>
+    </main>
+  </div>
+</div>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/customer.js"></script>
+<script src="../assets/js/bubbles.js"></script>
+</body>
+</html>
